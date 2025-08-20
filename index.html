@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Website - Nikhil Doddapaneni</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="container">
+
+      <div class="navbar">
+
+        <div class="logo-container">
+          <img src="image-removebg-preview (3).png" height="50rem" width="10rem" class="logo" />
+          <div class="logo-text"> .ikhil Doddapaneni</div>
+        </div>
+
+
+        <div class="nav-items">
+          <div>
+            <a href="#projects">Projects</a>
+          </div>
+
+          <div>
+            <a href="#skills">Skills</a>
+          </div>
+          <div>
+            <a href="#contactme">Contact Me</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="hero-section">
+        <div class="faded-text">Nikhil Doddapaneni</div>
+        <div class="hero-section-left">
+          <div class="hero-section-heading">
+            Hi! Nikhil Doddapaneni
+          </div>
+          <div class="hero-section-subheading">
+            I am a <span class="role"></span>
+          </div>
+
+          <div class="hero-section-description">
+            I’m a Data Scientist and here is my portfolio website. Here you’ll learn about my journey as a Data Scientist..
+          </div>
+
+          <button class="btn-pink" id="btn">Hire Me</button>
+<script> document.getElementById("btn").addEventListener("click", function () { const subject = "We are interested in hiring you"; const body = [ "Dear Nikhil Doddapaneni,", "", "We reviewed your portfolio and were impressed by your projects and experience. We would like to schedule an initial discussion to learn more about your background and to provide details about the role and our hiring process.","", "", "Best regards,", "[Your Name]", "[Your Role]", "[Your Company]" ].join("\n"); const mailto = "mailto:nik.doddapaneni@gmail.com" + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body); window.location.href = mailto; }); </script>        </div>
+
+        <div class="hero-section-right">
+
+          <div class="absolute icons icon-dots">
+            <!-- <img src="assets/dots.png" alt=""> -->
+          </div>
+          <div class="absolute icons icon-cube">
+            <!-- <img src="assets/cube.png" alt=""> -->
+          </div>
+          <div class="absolute icons icon-circle">
+            <!-- <img src="assets/circle.png" alt=""> -->
+          </div>
+          <div class="absolute icons icon-zigzag">
+            <!-- <img src="assets/zigzags.png" alt=""> -->
+          </div>
+          <div class="absolute icons icon-plus">
+            <!-- <img src="assets/plus.png" alt=""> -->
+          </div>
+          <div class="saurav-img">
+            <img src="Nikhil.jpg" alt="">
+          </div>
+        </div>
+
+
+
+      </div>
+
+    </div>
+
+    <div class="project-section" id="projects">
+      <h2 class="page-header">Projects</h2>
+      <div class="project-container">
+        <div class="project-card" id="project1">
+          <div class="project-number project-number-right">01</div>
+          <div class="project-content project-content-left">
+            <div class="project-skill-container">
+              <img src="Python LOGO.png" alt="" class="project-skill">
+              <img src="scikit learn.png" alt="" class="project-skill">
+              <img src="OpenCV_logo_black.svg.png" alt="" class="project-skill">
+              <img src="excel.png" alt="" class="project-skill">
+              <img src="mysql.png" alt="" class="project-skill">
+              
+             
+            </div>
+
+            <h2 class="project-heading">AI Based Attendence System</h2>
+
+            <div class="project-subheading">
+              Built an AI-powered attendance system using HOG for face detection and KNN for classification, achieving approximately 68% accuracy in real-world conditions. The system automates attendance processes, reducing manual effort by over 70% and reliably generating Excel reports for record-keeping. Designed for fast and dependable operation, it improves accuracy and efficiency while providing a scalable foundation for future enhancements.
+            </div>
+            
+              
+          </div>
+        </div>
+        <div class="project-card" id="project2">
+          <div class="project-number project-number-left">02</div>
+          <div class="project-content project-content-right">
+            <div class="project-skill-container">
+              <img src="Python LOGO.png" alt="" class="project-skill">
+              <img src="numpy-seeklogo.png" alt="" class="project-skill">
+              <img src="pandas-seeklogo.png" alt="" class="project-skill">
+              <img src="matlab.png" alt="" class="project-skill">
+              <img src="seaborn-seeklogo.png" alt="" class="project-skill">
+              <img src="power-bi-microsoft-seeklogo.png" alt="" class="project-skill">
+              </div>
+
+            <h2 class="project-heading">Customer Churn Prediction & Dashboard</h2>
+
+            <div class="project-subheading">
+              <p>Designed a customer churn prediction system enhanced <br>with prescriptive analytics to recommend targeted retention <br>strategies. The interactive dashboard delivers clear insights<br> into key churn drivers and actionable recommendations,<br> supporting data-driven decisions. Early results indicate the <br>approach can achieve up to a 20% reduction in churn, helping<br> improve customer loyalty and drive business growth.</p>
+            </div>
+            
+          </div>
+        </div>
+        <div class="project-card" id="project3">
+          <div class="project-number project-number-right">03</div>
+          <div class="project-content project-content-left">
+            <div class="project-skill-container">
+              <img src="Python LOGO.png" alt="" class="project-skill">
+              <img src="pandas-seeklogo.png" alt="" class="project-skill">
+              <img src="seaborn-seeklogo.png" alt="" class="project-skill">
+              <img src="scikit learn.png" alt="" class="project-skill">
+              <img src="tenseflow.png" alt="" class="project-skill">
+              <img src="Hugging face.png" alt="" class="project-skill">
+              <img src="excel.png" alt="" class="project-skill">
+               </div>
+
+            <h2 class="project-heading">Stock Price Prediction</h2>
+            <h2 class="project-heading">with Sentiment Analysis</h2>
+
+            <div class="project-subheading">
+              Developed a machine learning model leveraging sentiment analysis to predict stock ending prices by analyzing social media and financial news sentiment. The model achieved approximately 50% accuracy with a 20% standard deviation, reflecting the complexity and uncertainty of stock price movements. This project highlights the potential of integrating market sentiment with quantitative data to enhance stock price forecasting and support informed investment decisions.
+            </div>
+            
+          </div>
+        </div>
+        <div class="project-card" id="project4">
+          <div class="project-number project-number-left">04</div>
+          <div class="project-content project-content-right">
+            <div class="project-skill-container">
+              <img src="Python LOGO.png" alt="" class="project-skill">
+              <img src="scikit learn.png" alt="" class="project-skill">
+              <img src="OpenCV_logo_black.svg.png" alt="" class="project-skill">
+              <img src="excel.png" alt="" class="project-skill">
+              <img src="mysql.png" alt="" class="project-skill">
+              <img src="scikit learn.png" alt="" class="project-skill">
+            </div>
+
+            <h2 class="project-heading">Data Science Internship: Sales Analysis <br>& Forecasting</h2>
+
+            <div class="project-subheading">
+             Completed an internship at Wintek Services focused on data cleaning, exploratory data analysis (EDA), and dashboard creation. Applied mathematical and statistical techniques—such as regression analysis, hypothesis testing, and correlation studies—to uncover patterns and trends in sales data. Developed predictive models and interactive dashboards that visualized key sales metrics, enabling stakeholders to make data-driven decisions and optimize sales strategies effectively.
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div id="skills" class="container skill-container">
+
+      <div class="skill-container-left">
+        <h2 class="skill-heading">
+          <span class="caps">M</span>e and
+          <br>
+          MyTech Stack
+        </h2>
+        <div class="skill-subHeading">
+          <pTo pursue a challenging career and be a part of progressive organization that gives a scope to enhance my knowledge and where
+               I can use my current skill-set and desire to define and create best solution possible to become an invaluable asset of the
+               organization.</p>
+
+        </div>
+
+
+
+      </div>
+
+      <div class="skill-container-right">
+        <img class="blob-style" src="blob vector.png" alt="">
+        <img class="skills-logo" src="python-seeklogo.svg" alt="">
+        <img class="skills-logo" src="pandas.svg" alt="">
+        <img class="skills-logo" src="seaborn.svg" alt="">
+        <img class="skills-logo" src="hugging-face-seeklogo.svg" alt="">
+        <img class="skills-logo" src="microsoft-excel-seeklogo.svg" alt="">
+        <img class="skills-logo" src="scikit-learn-seeklogo.svg" alt="">
+        <!-- <img class="skills-logo" src="assets/Redux.svg" alt=""> -->
+        <img class="skills-logo" src="r-project-seeklogo.svg" alt="">
+        <img class="skills-logo" src="power-bI.svg" alt="">
+        <!-- <img class="skills-logo" src="assets/MaterialUI.svg" alt=""> -->
+        <img class="skills-logo" src="kaggle-seeklogo.svg" alt="">
+        <!-- <img class="skills-logo" src="assets/Git.svg" alt=""> -->
+        <img class="skills-logo" src="Github.svg" alt="">
+        <!-- <img class="skills-logo" src="assets/Graphql.svg" alt=""> -->
+        <img class="skills-logo" src="tensorflow-seeklogo.svg" alt="">
+        
+        <!-- <img class="skills-logo" src="assets/ChartJs.svg" alt=""> -->
+        <!-- <img class="skills-logo" src="assets/Bash.svg" alt=""> -->
+        <!-- <img class="skills-logo" src="assets/Docker.svg" alt=""> -->
+        <!-- <img class="skills-logo" src="assets/K8s.svg" alt=""> -->
+      </div>
+      <div class="faded-skill-text">Skills</div>
+
+    </div>
+
+    <div class="contactus-form-container" id="contactme">
+      <div class="container">
+        
+        <h1 class="contactus-heading">Contact Me</h1>
+      
+        
+        <h3 class="contactus-subheading">
+          Questions, Thoughts, Or Just Want To Say Hello?
+        </h3>
+
+        <div class="contactus-form-container">
+          <form class="form" action="">
+            <div class="formfield-container">
+              <input class="formfield" type="text" name="name" id="" placeholder="Enter your name" />
+
+              <input class="formfield" type="email" name="email" id="" placeholder="Enter your email address" />
+
+              <input class="formfield" type="text" name="subject" id="" placeholder="Enter Your Subject" />
+
+              <textarea name="message" id="" cols="30" rows="10" class="formfield formfield-textarea" placeholder="Enter Your Subject" />
+                
+
+        </textarea>
+            </div>
+
+            <div>
+              <button type="submit" class="btn-pink submit-btn" id="submit-btn">
+                Send Message
+                <i class="submit-icon fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+
+          </form>
+        </div>
+      </div>
+
+    </div>
+
+    <footer>
+      <div class="container">
+        <div class="footer-wrapper">
+        
+          <div class="footer-faded-text">Nikhil Doddapaneni</div>
+          <div class="link-wrapper">
+            <div>
+              <a href="#projects">Projects</a>
+            </div>
+            <div>
+              <a href="#skills">Skills</a>
+            </div>
+            <div>
+              <a href="#contactme">Conatct Me</a>
+            </div>
+          </div>
+
+          <div class="icon-wrapper">
+         
+            <a href="https://www.linkedin.com/in/nikhil-doddapaneni-122509250/" target="_blank"><img src="icons8-linkedin-96.png" alt="" height="32 rem"></a>
+
+         
+            <a href="mailto:nik.doddapaneni@gmail.com?subject=Subject%20Here&body=Type%20your%20message%20here" target="_blank"> <i class="fa-solid fa-envelope icon"></i></a>
+          
+          </div>
+
+        </div>
+      </div>
+    </footer>
+
+
+  </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://kit.fontawesome.com/58a810656e.js" crossorigin=""></script>
+  <script>
+
+    var typeData = new Typed(".role", {
+      strings: [
+        "Data Scientist",
+        "Data Analyst",
+        "Business Analyst",
+        "ML Engineer",
+        "AI Engineer",
+        
+      ],
+      loop: true,
+      typeSpeed: 100,
+      backSpeed: 80,
+      backDelay: 1000,
+    });
+
+  </script>
+
+</body>
+
+</html>
+
+
+
+
+
